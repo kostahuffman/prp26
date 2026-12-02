@@ -6,35 +6,35 @@ A comprehensive pricing engine for OTC derivatives.
 
 In Progress.
 
-## ✅ Pricing Package Features
+## Pricing Package Features
 
 ### Product Definition
-- ✅ **Concrete Product Classes**: Concrete products can be defined, such as Phoenix Notes, Snowball Notes.
-- ✅ **Compositional Structures**: Structures and be composed and Priced by collating Payoff Components
+- **Concrete Product Classes**: Concrete products can be defined, such as Phoenix Notes, Snowball Notes.
+- **Compositional Structures**: Structures and be composed and Priced by collating Payoff Components
 
 ### Pricing Engine
-- ✅ **Flexible Orchestrator Engine**: Engine takes various structure definitions and orchestrates inputs, simulation and analytics.
-- ✅ **Monto Carlo Path Generation**: Concrete products can be defined, such as Phoenix Notes, Snowball Notes.
+- **Flexible Orchestrator Engine**: Engine takes various structure definitions and orchestrates inputs, simulation and analytics.
+- **Monto Carlo Path Generation**: Concrete products can be defined, such as Phoenix Notes, Snowball Notes.
 
 ### Input Modelling
 
 #### Volatility Models
-- ✅ **SLV (Stochastic Local Vol)**: Two-stage calibration from implied vols (Heston + leverage function)
-- ✅ **Local Volatility**: Dupire's formula with finite difference approximation
-- ✅ **Heston**: QE variance simulation scheme for numerical stability
+- **SLV (Stochastic Local Vol)**: Two-stage calibration from implied vols (Heston + leverage function)
+- **Local Volatility**: Dupire's formula with finite difference approximation
+- **Heston**: QE variance simulation scheme for numerical stability
 
 #### Correlation Models
-- ✅ **Correlation Skew Surface**: State-dependent correlation as function of moneyness (in verification)
-- ✅ **Positive-definite enforcement**: Higham's algorithm for valid correlation matrices (in verification)
+- **Correlation Skew Surface**: State-dependent correlation as function of moneyness (in verification)
+- **Positive-definite enforcement**: Higham's algorithm for valid correlation matrices (in verification)
 
 ### Analytics, Risk & Performance
-- ✅ **GPU Acceleration**: CuPy backend for 3x speedup
-- ✅ **Adjoint Greeks**: Algorithmic differentiation (AAD) for O(1) Greeks (in progress)
-- ✅ **Snapshot/Restore**: Save calibrated state for repricing workflows
+- **GPU Acceleration**: CuPy backend for 3x speedup
+- **Adjoint Greeks**: Algorithmic differentiation (AAD) for O(1) Greeks (in progress)
+- **Snapshot/Restore**: Save calibrated state for repricing workflows
 
 ### Market Data
-- ✅ **Yahoo Finance**: Example connector for Yahoo Finance has been included.
-- ✅ **Kraken**: Example connector for Kraken Exchange has been included.
+- **Yahoo Finance**: Example connector for Yahoo Finance has been included.
+- **Kraken**: Example connector for Kraken Exchange has been included.
 
 
 ## Showcase
